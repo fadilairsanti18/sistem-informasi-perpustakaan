@@ -203,14 +203,11 @@ Struktur routing ini dibuat agar sistem lebih rapi, konsisten, mudah dipelihara,
 - **phpMyAdmin**
   - Alat manajemen database MySQL.
 
-- **HTML5**
+- **HTML**
   - Struktur halaman web.
 
-- **CSS3**
+- **CSS**
   - Styling dan tampilan antarmuka.
-
-- **JavaScript**
-  - Interaksi pengguna pada halaman web.
 
 - **XAMPP**
   - Web server lokal dan database server.
